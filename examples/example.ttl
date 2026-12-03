@@ -42,8 +42,8 @@
 
 <on-street-parking/parking-mad-101> a edintapar:OnStreetParking;
   dct:identifier "parking-mad-101";
-  <http://schema.org/address> <direccion-postal/28001>;
-  <http://schema.org/openingHours> "Mo-Fr 09:00-21:00; Sa 09:00-15:00";
+  <https://schema.org/address> <direccion-postal/28001>;
+  <https://schema.org/openingHours> "Mo-Fr 09:00-21:00; Sa 09:00-15:00";
   edintinf:belongsTo <barrio/salamanca>;
   edintinf:containsFacility <facility/mun-mad-04>;
   edintinf:hasInfrastructureType <edintkos:parking-superficie>;
@@ -59,8 +59,8 @@
 
 <on-street-parking/parking-mad-102> a edintapar:OnStreetParking;
   dct:identifier "parking-mad-102";
-  <http://schema.org/address> <direccion-postal/28014>;
-  <http://schema.org/openingHours> "Mo-Fr 09:00-21:00; Sa 09:00-15:00";
+  <https://schema.org/address> <direccion-postal/28014>;
+  <https://schema.org/openingHours> "Mo-Fr 09:00-21:00; Sa 09:00-15:00";
   edintinf:belongsTo <barrio/retiro>;
   edintinf:containsFacility <facility/mun-mad-03>;
   edintinf:hasInfrastructureType <edintkos:parking-superficie>;
@@ -76,8 +76,8 @@
 
 <on-street-parking/parking-mad-103> a edintapar:OnStreetParking;
   dct:identifier "parking-mad-103";
-  <http://schema.org/address> <direccion-postal/28012>;
-  <http://schema.org/openingHours> "24/7";
+  <https://schema.org/address> <direccion-postal/28012>;
+  <https://schema.org/openingHours> "24/7";
   edintinf:belongsTo <barrio/centro>;
   edintinf:containsFacility <facility/mun-mad-01>;
   edintinf:hasInfrastructureType <edintkos:parking-subterraneo>;
@@ -93,8 +93,8 @@
 
 <on-street-parking/parking-zgz-001> a edintapar:OnStreetParking;
   dct:identifier "parking-zgz-001";
-  <http://schema.org/address> <direccion-postal/50001>;
-  <http://schema.org/openingHours> "Mo-Fr 09:00-14:00, 17:00-20:00; Sa 09:00-14:00";
+  <https://schema.org/address> <direccion-postal/50001>;
+  <https://schema.org/openingHours> "Mo-Fr 09:00-14:00, 17:00-20:00; Sa 09:00-14:00";
   edintinf:belongsTo <barrio/casco-historico>;
   edintinf:containsFacility <facility/mun-zgz-01>;
   edintinf:hasInfrastructureType <edintkos:parking-superficie>;
@@ -110,8 +110,8 @@
 
 <on-street-parking/parking-zgz-002> a edintapar:OnStreetParking;
   dct:identifier "parking-zgz-002";
-  <http://schema.org/address> <direccion-postal/50001>;
-  <http://schema.org/openingHours> "Mo-Fr 09:00-14:00, 17:00-20:00; Sa 09:00-14:00";
+  <https://schema.org/address> <direccion-postal/50001>;
+  <https://schema.org/openingHours> "Mo-Fr 09:00-14:00, 17:00-20:00; Sa 09:00-14:00";
   edintinf:belongsTo <barrio/casco-historico>;
   edintinf:containsFacility <facility/mun-zgz-01>;
   edintinf:hasInfrastructureType <edintkos:parking-superficie>;

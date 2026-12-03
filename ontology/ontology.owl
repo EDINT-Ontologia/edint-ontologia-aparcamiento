@@ -20,7 +20,6 @@
      xmlns:schema="https://schema.org/"
      xmlns:widoco="https://w3id.org/widoco/vocab#"
      xmlns:dcterms="http://purl.org/dc/terms/"
-     xmlns:schema1="http://schema.org/"
      xmlns:edintinf="https://edint.es/def/infraestructura#"
      xmlns:edintveh="https://edint.es/def/censo-vehiculos#"
      xmlns:edintzone="https://edint.es/def/zona-regulatoria#"
@@ -224,15 +223,15 @@ Los aparcamientos son una intalación más de la infraestructura de la ciudad po
     
 
 
-    <!-- http://schema.org/domainIncludes -->
+    <!-- https://schema.org/domainIncludes -->
 
-    <owl:AnnotationProperty rdf:about="http://schema.org/domainIncludes"/>
+    <owl:AnnotationProperty rdf:about="https://schema.org/domainIncludes"/>
     
 
 
-    <!-- http://schema.org/rangeIncludes -->
+    <!-- https://schema.org/rangeIncludes -->
 
-    <owl:AnnotationProperty rdf:about="http://schema.org/rangeIncludes"/>
+    <owl:AnnotationProperty rdf:about="https://schema.org/rangeIncludes"/>
     
 
 

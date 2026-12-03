@@ -138,14 +138,6 @@ _:genid10 rdfs:label "Regulated Zones (edintzone)"@en ,
 <http://purl.org/vocab/vann/preferredNamespaceUri> rdf:type owl:AnnotationProperty .
 
 
-###  http://schema.org/domainIncludes
-<http://schema.org/domainIncludes> rdf:type owl:AnnotationProperty .
-
-
-###  http://schema.org/rangeIncludes
-<http://schema.org/rangeIncludes> rdf:type owl:AnnotationProperty .
-
-
 ###  http://www.w3.org/2002/07/owl#versionIRI
 owl:versionIRI rdf:type owl:AnnotationProperty .
 
@@ -186,8 +178,16 @@ owl:versionInfo rdf:type owl:AnnotationProperty .
 <https://schema.org/creativeWorkStatus> rdf:type owl:AnnotationProperty .
 
 
+###  https://schema.org/domainIncludes
+<https://schema.org/domainIncludes> rdf:type owl:AnnotationProperty .
+
+
 ###  https://schema.org/funding
 <https://schema.org/funding> rdf:type owl:AnnotationProperty .
+
+
+###  https://schema.org/rangeIncludes
+<https://schema.org/rangeIncludes> rdf:type owl:AnnotationProperty .
 
 
 ###  https://w3id.org/mod#createdWith
